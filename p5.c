@@ -12,10 +12,10 @@
 int main()
 {
     int a = 10;
-    int b = a++;
+    int b = ++a;
 
-    printf("value of a : %d\n",a);
-    printf("value of b : %d\n",b);
+    printf("value of a : %d\n",a); //11
+    printf("value of b : %d\n",b); //10
 
     return 0;
 }
