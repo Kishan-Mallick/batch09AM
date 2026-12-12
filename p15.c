@@ -7,8 +7,8 @@
 #include<stdio.h>
 int main()
 {
-    int a = 23;
-    int b = 35;
+    int a = 25;
+    int b = 6;
 
     int ans = a & b;
 
