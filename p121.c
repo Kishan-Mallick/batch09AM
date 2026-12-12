@@ -11,7 +11,8 @@
 */
 
 #include<stdio.h>
-int main()
+
+void pattern1()
 {
     int n;
     printf("Enter the value of n\n");
@@ -34,5 +35,10 @@ int main()
         printf("\n");
     }
 
+}
+
+int main()
+{
+    pattern1();
     return 0;
 }
