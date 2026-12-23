@@ -1,0 +1,40 @@
+#include<stdio.h>
+
+void reverse(int arr[],int size)
+{
+    int i = 0;
+    int j = size-1;
+
+    while(i<j)
+    {
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
+
+        i++;
+        j--;
+    }
+}
+int main()
+{
+    int arr[6]  = {17,20,11,19,15,18};
+    int size = 6;
+
+    printf("Array before reverse\n");
+    for(int i = 0;i<size;i++)
+    {
+        printf("%d  ",arr[i]);
+    }
+
+    printf("\n");
+
+    reverse(arr,size);
+
+    printf("Array After reverse\n");
+    for(int i = 0;i<size;i++)
+    {
+        printf("%d  ",arr[i]);
+    }
+
+    printf("\n");
+}
