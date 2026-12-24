@@ -59,6 +59,8 @@ int compare(char str1[],char str2[])
     int len1 = length(str1);
     int len2 = length(str2);
 
+    
+
     int i = 0;
     int j = 0;
 
@@ -100,6 +102,9 @@ int main()
 
     printf("Enter string 2\n");
     scanf("%s",str2);
+
+    lower(str1);
+    lower(str2);
 
     int ans = compare(str1,str2);
 
