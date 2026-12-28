@@ -61,7 +61,7 @@ int main()
     if(ptr == NULL)
     {
         printf("Error allocation Memory!!!!\n");
-        exit(EXIT_SUCCESS);
+        exit(EXIT_FAILURE);
     }
 
     for(int i = 0;i<n;i++)
